@@ -1,18 +1,18 @@
 # 🏠 Home Connect
 
-Home Connect is a modern real estate web application that helps users find properties for **rent**, **resale**, and **purchase** in one place. The platform provides an easy-to-use interface for browsing properties, viewing details, and connecting with property owners.
+Home Connect is a real estate web application that allows users to find properties for **rent** and **resale**. It provides a simple, user-friendly interface for browsing properties, viewing details, and contacting property owners.
 
 ## Features
 
 * 🏡 Browse properties for Rent and Resale
-* 🔍 Search and filter properties
-* 📍 Interactive map for property locations
+* 🔍 Search properties
+* 📍 Interactive property location map
 * ❤️ Save favorite properties
-* 👤 User authentication (Login & Signup)
-* 📱 Responsive design for mobile and desktop
+* 👤 User Login and Signup
 * 🖼️ Property image gallery
-* 📄 Detailed property information
-* 🔐 Admin panel for property management
+* 📄 View complete property details
+* 🔐 Admin panel for managing property listings
+* 📱 Responsive design for desktop and mobile devices
 * ⚡ Fast and modern user interface
 
 ## Technologies Used
@@ -24,17 +24,17 @@ Home Connect is a modern real estate web application that helps users find prope
 * Firebase Authentication
 * Firebase Firestore
 * React Router
-* Lucide React Icons
+* Lucide React
 
 ## Installation
 
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/your-AvalBakal/home-connect.git
+git clone https://github.com/your-username/home-connect.git
 ```
 
-2. Go to the project folder:
+2. Open the project folder:
 
 ```bash
 cd home-connect
@@ -46,7 +46,7 @@ cd home-connect
 npm install
 ```
 
-4. Start the development server:
+4. Run the project:
 
 ```bash
 npm run dev
@@ -55,20 +55,17 @@ npm run dev
 ## Future Improvements
 
 * Property owner document upload
-* Property approval system
-* Online chat between buyers and owners
-* Property booking requests
-* AI-based property recommendations
-* Email notifications
-* Advanced search filters
+* Property verification status
+* Better search and filter options
+* Online property booking request
+* More property categories
 
 ## Disclaimer
 
-This project was developed for educational and portfolio purposes. Property information shown in the demo is for demonstration only and should not be considered verified unless explicitly reviewed through a verification process.
+This project was developed for educational and portfolio purposes. The property information shown is for demonstration only and is not legally verified.
 
 ## Author
 
 **Aval**
-IT Engineering Student
+Computer Engineering Student
 GH Raisoni College, Jalgaon
-
