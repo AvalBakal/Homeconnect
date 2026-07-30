@@ -7,7 +7,6 @@ Home Connect is a real estate web application that allows users to find properti
 * 🏡 Browse properties for Rent and Resale
 * 🔍 Search properties
 * 📍 Interactive property location map
-* ❤️ Save favorite properties
 * 👤 User Login and Signup
 * 🖼️ Property image gallery
 * 📄 View complete property details
@@ -67,5 +66,5 @@ This project was developed for educational and portfolio purposes. The property 
 ## Author
 
 **Aval**
-Computer Engineering Student
+IT Engineering Student
 GH Raisoni College, Jalgaon
